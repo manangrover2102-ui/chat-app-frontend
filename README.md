@@ -1,70 +1,110 @@
-# Getting Started with Create React App
+📖 Overview
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a real-time chat application that allows users to join chat rooms, send and receive messages instantly, view online users, and load chat history.
+The application is built with a full-stack architecture and uses Socket.io for real-time communication.
 
-## Available Scripts
+The project focuses on correct real-time behavior, scalability, and clean separation of frontend and backend.
 
-In the project directory, you can run:
+🧰 Tech Stack
+Frontend
 
-### `npm start`
+React.js
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Socket.io Client
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+CSS
 
-### `npm test`
+Backend
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Node.js
 
-### `npm run build`
+Express.js
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Socket.io
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+MongoDB (Mongoose)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Deployment
 
-### `npm run eject`
+Frontend: Netlify
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Backend: Render
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Database: MongoDB Atlas
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+✨ Features
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Join chat rooms using username
 
-## Learn More
+Real-time messaging with Socket.io
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Multiple users in the same room
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Chat history persistence (MongoDB)
 
-### Code Splitting
+Online users list per room
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Typing indicator
 
-### Analyzing the Bundle Size
+Message timestamps
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Responsive, WhatsApp-inspired UI
 
-### Making a Progressive Web App
+🔄 Socket Events
+Event	Description
+joinRoom	Join a specific chat room
+chatMessage	Send & receive messages
+chatHistory	Load previous messages
+typing	Show typing indicator
+onlineUsers	Update online users list
+🗂️ Project Structure
+Backend
+backend/
+├── models/
+├── socket/
+├── server.js
+└── package.json
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Frontend
+frontend/
+├── src/
+│   ├── components/
+│   ├── socket.js
+│   ├── App.js
+│   └── style.css
+└── package.json
 
-### Advanced Configuration
+▶️ Running Locally
+Backend
+cd backend
+npm install
+node server.js
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Frontend
+cd frontend
+npm install
+npm start
 
-### Deployment
+📱 Mobile App (Optional)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+A React Native mobile client was explored using the same backend and socket events.
+Due to system constraints, the focus was kept on delivering a stable, fully deployed web application.
+The backend is platform-agnostic and ready to support mobile clients.
 
-### `npm run build` fails to minify
+🚀 Future Improvements
+
+User authentication
+
+Private 1-to-1 chats
+
+File sharing
+
+Push notifications
+
+Full mobile app deployment
+
+👤 Author
+
+Manan Grover
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
